@@ -3,318 +3,336 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Brand RJ02 | Shoes & Garments</title>
+  <title>Brand RJ02 — Digital Profile Card</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Inter', sans-serif;
     }
 
     body {
-      background: linear-gradient(160deg, #111111 0%, #1c1917 50%, #2a1407 100%);
+      background-color: #14110f;
       color: #ffffff;
-      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
       display: flex;
       justify-content: center;
-      padding: 24px 16px 40px;
+      min-height: 100vh;
+      padding: 28px 16px 40px;
     }
 
     .container {
       width: 100%;
-      max-width: 440px;
-      text-align: center;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    .logo-wrap {
-      width: 104px;
-      height: 104px;
-      margin: 0 auto 14px;
+    /* Logo Badge */
+    .logo-wrapper {
+      width: 96px;
+      height: 96px;
       border-radius: 50%;
-      padding: 4px;
-      background: linear-gradient(135deg, #ff6a00, #ffb703);
-      box-shadow: 0 10px 28px rgba(255, 106, 0, 0.35);
-    }
-
-    .logo-inner {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: #ff6a00;
+      background: radial-gradient(circle at 30% 30%, #ff9900, #e65c00);
+      border: 3px solid #ffb84d;
+      box-shadow: 0 0 24px rgba(255, 136, 0, 0.35);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
-      color: #fff;
-      line-height: 1.05;
-      border: 2px solid #fff;
+      text-align: center;
+      padding: 8px;
+      margin-bottom: 16px;
     }
 
-    .logo-inner span.small {
-      font-size: 9px;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      opacity: 0.95;
-    }
-
-    .logo-inner span.big {
-      font-size: 16px;
+    .logo-sub {
+      font-size: 7.5px;
+      font-weight: 700;
       letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #fff8eb;
+      margin-bottom: 2px;
     }
 
-    h1 {
-      font-size: 24px;
+    .logo-main {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #ffffff;
+      letter-spacing: 0.4px;
+    }
+
+    /* Profile Header */
+    .brand-name {
+      font-size: 22px;
       font-weight: 800;
       letter-spacing: -0.3px;
       margin-bottom: 4px;
     }
 
-    .handle {
-      color: #fdba74;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .tagline {
+    .brand-handle {
       font-size: 13.5px;
-      color: #d6d3d1;
-      margin-bottom: 22px;
-      line-height: 1.45;
+      font-weight: 600;
+      color: #ff8c24;
+      margin-bottom: 10px;
     }
 
-    .links {
+    .brand-bio {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #cfc9c4;
+      text-align: center;
+      max-width: 340px;
+      margin-bottom: 22px;
+    }
+
+    /* Action Buttons */
+    .links-list {
+      width: 100%;
       display: flex;
       flex-direction: column;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
 
     .link-btn {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      width: 100%;
+      padding: 13px 16px;
+      background-color: #211d1b;
+      border: 1px solid #332d29;
+      border-radius: 14px;
       text-decoration: none;
       color: #ffffff;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 14px 18px;
-      border-radius: 14px;
+      font-size: 14.5px;
       font-weight: 600;
-      font-size: 15px;
-      transition: transform 0.15s ease, background 0.15s ease;
+      transition: transform 0.15s ease, background-color 0.15s ease;
     }
 
-    .link-btn:active,
     .link-btn:hover {
-      transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.14);
+      background-color: #2a2522;
+      transform: translateY(-1px);
     }
 
-    .link-left {
+    .link-btn.whatsapp-highlight {
+      background-color: #16291e;
+      border-color: #265438;
+    }
+
+    .link-btn.whatsapp-highlight:hover {
+      background-color: #1c3527;
+    }
+
+    .btn-left {
       display: flex;
       align-items: center;
       gap: 14px;
     }
 
     .icon-box {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 18px;
-      color: #fff;
+      font-size: 17px;
+      flex-shrink: 0;
     }
 
-    .wa-group .icon-box { background: #25D366; }
-    .insta .icon-box { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
-    .yt .icon-box { background: #FF0000; }
-    .fb .icon-box { background: #1877F2; }
-    .review .icon-box { background: #FBBC05; color: #111; }
+    .icon-wa { background-color: #25D366; color: #ffffff; }
+    .icon-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #ffffff; }
+    .icon-yt { background-color: #FF0000; color: #ffffff; }
+    .icon-fb { background-color: #1877F2; color: #ffffff; }
+    .icon-gr { background-color: #FFB800; color: #1a1512; }
 
-    .link-btn.wa-group {
-      background: linear-gradient(90deg, rgba(37, 211, 102, 0.22), rgba(255, 255, 255, 0.07));
-      border-color: rgba(37, 211, 102, 0.45);
-    }
-
-    .arrow {
-      color: #a8a29e;
+    .chevron {
+      color: #8c8580;
       font-size: 13px;
     }
 
-    .card {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 16px;
+    /* Info Cards */
+    .info-card {
+      width: 100%;
+      background-color: #211d1b;
+      border: 1px solid #332d29;
+      border-radius: 14px;
       padding: 16px;
-      text-align: left;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    .card-title {
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 0.7px;
-      color: #fdba74;
-      font-weight: 700;
-      margin-bottom: 12px;
+    .card-header {
       display: flex;
       align-items: center;
       gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #ff8c24;
+      margin-bottom: 12px;
     }
 
-    .loc-item {
-      margin-bottom: 10px;
+    .location-title {
       font-size: 13.5px;
-      line-height: 1.45;
-      color: #e7e5e4;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
     }
 
-    .loc-item:last-child {
-      margin-bottom: 0;
+    .location-address {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #cfc9c4;
     }
 
-    .loc-item strong {
-      color: #fff;
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    .contact-grid {
+    /* Contact Grid */
+    .contact-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-top: 8px;
     }
 
-    .call-btn {
+    .call-btn, .wa-inquiry-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 11px 10px;
+      padding: 11px 12px;
       border-radius: 10px;
-      background: #ff6a00;
-      color: #fff;
-      text-decoration: none;
       font-size: 13.5px;
       font-weight: 700;
-    }
-
-    .call-btn.secondary {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-    }
-
-    footer {
-      margin-top: 24px;
-      font-size: 12px;
-      color: #a8a29e;
-    }
-
-    footer a {
-      color: #fdba74;
       text-decoration: none;
-      font-weight: 600;
+      transition: opacity 0.15s ease;
+    }
+
+    .call-btn {
+      background-color: #ff6b00;
+      color: #ffffff;
+    }
+
+    .wa-inquiry-btn {
+      background-color: #2a2522;
+      border: 1px solid #3d3632;
+      color: #ffffff;
+    }
+
+    .call-btn:hover, .wa-inquiry-btn:hover {
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #8c8580;
+    }
+
+    .footer span {
+      color: #ff8c24;
+      font-weight: 700;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="logo-wrap">
-      <!-- Real logo image lagana ho to is div ki jagah <img src="logo.png" alt="Brand RJ02" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" /> laga dein -->
-      <div class="logo-inner">
-        <span class="small">A Fashion Hub</span>
-        <span class="big">BRAND<br/>RJ02</span>
-      </div>
+    <!-- Logo -->
+    <div class="logo-wrapper">
+      <div class="logo-sub">A FASHION HUB</div>
+      <div class="logo-main">BRAND<br>RJ02</div>
     </div>
 
-    <h1>Brand RJ02</h1>
-    <div class="handle">@brand_rj02</div>
-    <p class="tagline">Branded Shoes, Crocs, Flip Flops, T-Shirts, Lowers &amp; Jeans — All Available at Best Rates</p>
+    <!-- Header -->
+    <h1 class="brand-name">Brand RJ02</h1>
+    <div class="brand-handle">@brand_rj02</div>
+    <p class="brand-bio">
+      Branded Shoes, Crocs, Flip Flops, T-Shirts, Lowers &amp; Jeans — All Available at Best Rates
+    </p>
 
-    <div class="links">
-      <!-- 1. WhatsApp Group Join -->
-      <a class="link-btn wa-group" href="https://chat.whatsapp.com/F9QBf650gmu4DbapAipbhK" target="_blank" rel="noopener">
-        <div class="link-left">
-          <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+    <!-- Social & Action Links -->
+    <div class="links-list">
+      <a href="https://wa.me/917014546157?text=Hi%20Brand%20RJ02,%20please%20add%20me%20to%20the%20New%20Stock%20WhatsApp%20Group" target="_blank" class="link-btn whatsapp-highlight">
+        <div class="btn-left">
+          <div class="icon-box icon-wa"><i class="fa-brands fa-whatsapp"></i></div>
           <span>Join WhatsApp Group (New Stock)</span>
         </div>
-        <i class="fa-solid fa-chevron-right arrow"></i>
+        <i class="fa-solid fa-chevron-right chevron"></i>
       </a>
 
-      <!-- 2. Instagram -->
-      <a class="link-btn insta" href="https://www.instagram.com/brand_rj02?igsh=bnY4ejZxY2k3ejF0&utm_source=qr" target="_blank" rel="noopener">
-        <div class="link-left">
-          <div class="icon-box"><i class="fa-brands fa-instagram"></i></div>
+      <a href="https://www.instagram.com/brand_rj02" target="_blank" class="link-btn">
+        <div class="btn-left">
+          <div class="icon-box icon-ig"><i class="fa-brands fa-instagram"></i></div>
           <span>Follow on Instagram</span>
         </div>
-        <i class="fa-solid fa-chevron-right arrow"></i>
+        <i class="fa-solid fa-chevron-right chevron"></i>
       </a>
 
-      <!-- 3. YouTube -->
-      <a class="link-btn yt" href="https://www.youtube.com/@brand_rj02" target="_blank" rel="noopener">
-        <div class="link-left">
-          <div class="icon-box"><i class="fa-brands fa-youtube"></i></div>
+      <a href="#" target="_blank" class="link-btn">
+        <div class="btn-left">
+          <div class="icon-box icon-yt"><i class="fa-brands fa-youtube"></i></div>
           <span>Subscribe on YouTube</span>
         </div>
-        <i class="fa-solid fa-chevron-right arrow"></i>
+        <i class="fa-solid fa-chevron-right chevron"></i>
       </a>
 
-      <!-- 4. Facebook Page -->
-      <a class="link-btn fb" href="https://www.facebook.com/Brandrj02?mibextid=wwXIfr" target="_blank" rel="noopener">
-        <div class="link-left">
-          <div class="icon-box"><i class="fa-brands fa-facebook-f"></i></div>
+      <a href="#" target="_blank" class="link-btn">
+        <div class="btn-left">
+          <div class="icon-box icon-fb"><i class="fa-brands fa-facebook-f"></i></div>
           <span>Follow on Facebook</span>
         </div>
-        <i class="fa-solid fa-chevron-right arrow"></i>
+        <i class="fa-solid fa-chevron-right chevron"></i>
       </a>
 
-      <!-- 5. Google Review -->
-      <a class="link-btn review" href="https://www.google.com/search?sca_esv=4f428a4d487818c3&rlz=1C1CHBD_enIN1205IN1206&sxsrf=AKL5yDgbmLoRi7SFZOweUySv1Hydpr1lOQ:1798184121748&q=Brand+Rj02&si=AE1YtOqiKPb2pdLXAi8quZ9vbH4aVq_aX8-3H9iFBLpRNK95c32OtVhC4JTADmP7G6xLJQjINAy3z-VkoIziBOcpUi06-THktzMLy_qUncu6gihLbCjSJZR5hYybXmy_oCkkMSOeZImS&uds=AE2AFgZMw9nw52AJx8A20Rdliol59G_rdWILNiz67lg-PtKQjOIXfHN6fRk9RVyI8Nm2q-UOUEbNp90XCtMBxNtikd9-2oRmyLsWDxsZ3YgaEiwLBTS55b4&sa=X&ved=2ahUKEwjot8Tuhe6YAxUucGwGHW_-BEcQrrQLegQIJRAA&biw=1745&bih=828&dpr=1.1#lrd=0x39729907a13f2fc9:0xf8d7b502119b50ce,3,,,," target="_blank" rel="noopener">
-        <div class="link-left">
-          <div class="icon-box"><i class="fa-solid fa-star"></i></div>
+      <a href="https://www.google.com/search?q=Brand+Rj02+Jyoti+rao%2C+Moti+Doongri%2C+Alwar%2C+Rajasthan&sca_esv=4f428a4d487818c3&rlz=1C1CHBD_enIN1205IN1206&biw=1745&bih=828&sxsrf=AKL5yDh-mHdAkvhrqr7wMp4CTKxoAAuDKA%3A1798540576879&ei=II0za-mQNcyShvcP1Iv9mA4&oq=brand+rj02+jy&gs_lp=Egxnd3Mtd2l6LXNlcnAiDWJyYW5kIHJqMDIgankqAggBMgQQIxgnMgIQJjIIEAAYiQUYogQyBRAAGO8FMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIESLAsUIMXWNAZcAJ4AJABAJgBkwGgAZ8DqgEDMC4zuAEDyAEA-AEBmAIEoAK2AsICCBAAGO8FGLADmAMAiAYBkAYFkgcDMi4yoAfIDLIHAzAuMrgHrALCBwUwLjIuMsgHEIAIAQ&sclient=gws-wiz-serp#lrd=0x397299b1ce772475:0x49dc982fc954dff2,3,,,," target="_blank" class="link-btn">
+        <div class="btn-left">
+          <div class="icon-box icon-gr"><i class="fa-solid fa-star"></i></div>
           <span>Rate Us on Google Review</span>
         </div>
-        <i class="fa-solid fa-chevron-right arrow"></i>
+        <i class="fa-solid fa-chevron-right chevron"></i>
       </a>
     </div>
 
-    <!-- Store Locations -->
-    <div class="card">
-      <div class="card-title"><i class="fa-solid fa-location-dot"></i> Store Locations (Alwar)</div>
-      <div class="loc-item">
-        <strong>Location 1 — Tijara Fatak</strong>
-        Shiv Colony, Near Tijara Phatak Over Bridge, Opp. Hanuman Mandir, Alwar
+    <!-- Store Location -->
+    <div class="info-card">
+      <div class="card-header">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>STORE LOCATION (ALWAR)</span>
       </div>
-      <div class="loc-item">
-        <strong>Location 2 — Jyotiba Rao Circle</strong>
+      <div class="location-title">Location 1 — Jyotiba Rao Circle</div>
+      <div class="location-address">
         Bus Stand Road, Jyotiba Rao Circle, Alwar City, Rajasthan 301001
       </div>
     </div>
 
-    <!-- Call & WhatsApp Numbers -->
-    <div class="card">
-      <div class="card-title"><i class="fa-solid fa-phone"></i> Call &amp; WhatsApp Inquiry</div>
-      <div class="contact-grid">
-        <a class="call-btn" href="tel:+917014546157"><i class="fa-solid fa-phone"></i> 70145 46157</a>
-        <a class="call-btn secondary" href="https://wa.me/917014546157" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-        <a class="call-btn" href="tel:+918824924586"><i class="fa-solid fa-phone"></i> 88249 24586</a>
-        <a class="call-btn secondary" href="https://wa.me/918824924586" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    <!-- Call & WhatsApp Inquiry -->
+    <div class="info-card">
+      <div class="card-header">
+        <i class="fa-solid fa-phone"></i>
+        <span>CALL &amp; WHATSAPP INQUIRY</span>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+917014546157" class="call-btn">
+          <i class="fa-solid fa-phone"></i>
+          <span>70145 46157</span>
+        </a>
+        <a href="https://wa.me/917014546157" target="_blank" class="wa-inquiry-btn">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
       </div>
     </div>
 
-    <footer>
-  Digital Card by <a href="https://www.instagram.com/brandboardbyswastik/" target="_blank" rel="noopener">brandboardbyswastik</a>
-</footer>
+    <!-- Footer -->
+    <div class="footer">
+      Digital Card by <span>brandboardbyswastik</span>
+    </div>
   </div>
 </body>
 </html>
